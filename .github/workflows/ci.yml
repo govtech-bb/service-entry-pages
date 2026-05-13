@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the build runs
+        run: python3 src/build.py
+      - name: Check expected output exists
+        run: |
+          test -f dist/index.html
+          test -f dist/common-assumptions.html
+          test -d dist/services
+          test -d dist/categories
+          test -d dist/markdown/services
+          test -d dist/data/services
+          # Sanity: at least 90 service pages
+          count=$(ls dist/services/*.html | wc -l)
+          if [ "$count" -lt 90 ]; then
+            echo "Expected at least 90 service pages, got $count"
+            exit 1
+          fi
+          echo "Built $count service pages."
