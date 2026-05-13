@@ -1,0 +1,53 @@
+{
+  "slug": "reentry-application",
+  "title": "Apply for re-entry to Barbados",
+  "category": "immigration-and-citizenship",
+  "description": "Non-nationals with permanent residence apply for re-entry permission before travelling overseas.",
+  "summary": [
+    "If you have permanent residence or immigrant status and you plan to leave Barbados for a while, you can apply for re-entry permission. This guarantees you can come back without losing your status.",
+    "Apply before you travel. The form asks for your travel dates, the country or countries you are going to, and details of your status in Barbados.",
+    "Once granted, the re-entry permission is normally valid for a set period. If you take longer than the permitted absence, you may lose your status and have to apply again.",
+    "Bring your status document (the permanent residence certificate or the immigrant status letter) with you when you apply. The Department of Immigration will check it against their records."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name and address",
+      "your TRN (Tax Registration Number) or NRN",
+      "your passport details",
+      "the date you plan to leave Barbados and the date you plan to return",
+      "the country or countries you are travelling to"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Permanent residence certificate or immigrant status document"
+      },
+      {
+        "name": "Two passport-size photographs"
+      },
+      {
+        "name": "Proof of payment of the re-entry fee"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Normally valid for a set period’ – exact lengths should be confirmed with Immigration.",
+    "‘May lose your status if absence is too long’ is general Immigration practice.",
+    "Fee structure is not named."
+  ]
+}

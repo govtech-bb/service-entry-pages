@@ -1,0 +1,46 @@
+{
+  "slug": "seniors-recreational-activities",
+  "title": "Register for the Seniors' Recreational Activities Programme",
+  "category": "senior-care",
+  "description": "Register an older person for community-based recreational and social activities.",
+  "summary": [
+    "The Seniors' Recreational Activities Programme offers older Barbadians a wide range of community-based activities. Common offers include gentle exercise classes, social events, day trips to places of interest, learning sessions and crafts.",
+    "Activities are designed to be accessible. The NAB takes mobility, dietary and medical needs into account when planning sessions.",
+    "Most activities happen in community centres or at NAB venues. Some are free; others have a small charge to cover materials or transport.",
+    "Sign up using the registration form. If the senior is doing physical activity, a recent medical clearance from their doctor is required."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "the senior's full name, address and date of birth",
+      "the senior's National Registration Number",
+      "the activities the senior is interested in",
+      "any mobility, dietary or medical needs",
+      "the family or emergency contact"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Photo ID for the senior"
+      },
+      {
+        "name": "Recent medical clearance, if doing physical activities"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "National Assistance Board, Ministry of People Empowerment and Elder Affairs",
+    "address": "Wildey, St. Michael",
+    "phone": [
+      "(246) 535-1900"
+    ],
+    "email": "nab@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "assumptions": [
+    "'Some are free; others have a small charge' is general practice for community programmes.",
+    "‘Medical clearance for physical activity’ is a working assumption."
+  ]
+}

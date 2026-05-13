@@ -1,82 +1,51 @@
-# service-entry-pages
+# Find a government service
 
-Citizen-facing entry pages for every Government of Barbados form we have in scope. Modelled on the alpha.gov.bb pattern at <https://alpha.gov.bb/family-birth-relationships/get-birth-certificate>. Uses the published [@govtech-bb/styles](https://github.com/GovTechBB/design-system) design system.
+Before you start a form or go to a government office, find out what you will need. Each page tells you what to bring, how long it takes and what it will cost.
 
-We started this work after user research told us citizens wanted to know what they would need – documents, information, ID, fees – **before** they started filling out a form or went to a government office. Each entry page in this repo is that pre-form moment.
-
-## Status
-
-This is a **working draft**. Most of the pages contain copy that was inferred from the form itself or from how similar Barbadian services usually work – we have not yet confirmed the detail with the responsible agency. Sections that are inferred are marked with ⚠ on the rendered page, and the yellow callout at the bottom of every page lists each guess. The [common working assumptions](./dist/common-assumptions.html) page groups the recurring guesses across the whole site so you can plan one round of conversations to confirm them all.
-
-## What's in the repo
-
-| Path | What it is |
-| --- | --- |
-| `src/build.py` | The build script. Reads the Python catalogue, emits HTML, Markdown and JSON. |
-| `src/data/catalogue.py` | Category list, contact records, and the core set of services. |
-| `src/data/catalogue_business.py` | Services in the Business and companies and Trade categories. |
-| `src/data/catalogue_youth.py` | Services in the Youth and community category. |
-| `src/data/catalogue_new.py` | Services added after the second round of forms came in (Immigration, Housing, Senior care, Family, plus additions to existing categories). |
-| `src/data/extensions.py` / `extensions_2.py` / `extensions_3.py` | Per-service long-form overviews and the list of working assumptions. |
-| `dist/` | Generated output. Created by the build, deployed by CI. Not committed. |
-| `.github/workflows/deploy.yml` | Builds the site and deploys to GitHub Pages on every push to `main`. |
-
-## Quick start
-
-```sh
-# clone
-git clone git@github.com:GovTechBB/service-entry-pages.git
-cd service-entry-pages
-
-# build (no dependencies beyond standard library Python 3.10+)
-python3 src/build.py
-
-# open the result
-open dist/index.html
-```
-
-## Adding or correcting a service
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md).
-
-The short version: add a service dict to one of the `catalogue_*.py` files, add a matching long-form entry to one of the `extensions_*.py` files, and run the build. Every service must have a unique `slug`, a category, a title, a description and a summary. Everything else is optional.
+**See the [common working assumptions](common-assumptions.md) across these pages** for a fast read on what still needs confirming with each agency.
 
 ## Categories
 
-| Category | Services |
-| --- | --- |
-| Driving and transport | 19 |
-| Family, births and certificates | 1 |
-| National Insurance and benefits | 12 |
-| Immigration and citizenship | 18 |
-| Housing and land | 4 |
-| Senior care and elder support | 3 |
-| Firearms | 4 |
-| Safety and public events | 3 |
-| Business and companies | 12 |
-| Trade, exports and imports | 7 |
-| Youth and community programmes | 12 |
+### [Driving and transport](markdown/categories/driving-and-transport.md) (19 services)
 
-## Plain language
+Register, transfer or change a vehicle, import a car, get a vehicle inspection, get a permit to move a building, and other things you do with the Barbados Licensing Authority.
 
-Every entry page is written for citizens, not civil servants. Short sentences, active voice, ‘you’ not ‘the applicant’, British English spelling. See the [GovBB plain-language patterns](https://govtech-bb.github.io/design-system/llm/references/service-patterns.md) for the wider GovTech standard.
+### [Family, births and certificates](markdown/categories/family-and-registration.md) (1 service)
 
-## How the entry pages flag what is and isn't from the form
+Register a birth, get a copy of a certificate, and other services from the Registration Department.
 
-Every entry page is generated from a structured service definition. Each section of a page is one of:
+### [National Insurance and benefits](markdown/categories/national-insurance-and-benefits.md) (12 services)
 
-| Source | Examples |
-| --- | --- |
-| **Verified** – came from the form itself or from law | Overview (paragraphs we wrote referencing the Act), Before you start (the field list on the form), the title |
-| **Inferred** – general practice, common rules, what we expect | Who can apply, Documents, Cost, How long it takes, How to apply, Edge cases, After you apply, Contact |
+Apply for pensions and benefits, register with the NIS, set up direct deposit and prove your status to keep payments coming.
 
-The inferred sections are marked in two places:
+### [Immigration and citizenship](markdown/categories/immigration-and-citizenship.md) (18 services)
 
-1. Inline on the rendered page, with a yellow ⚠ "Working draft – please confirm" tag at the top of the section.
-2. In the yellow "What we've assumed on this page" callout at the bottom of every entry page.
+Apply for permanent residence, a work permit, a stay extension, citizenship, naturalisation or a student certificate. Services from the Department of Immigration.
 
-Recurring patterns across the whole site are summarised on the [common working assumptions](./dist/common-assumptions.html) page.
+### [Housing and land](markdown/categories/housing-and-land.md) (4 services)
 
-## Licence
+Apply to buy or rent a home from the National Housing Corporation, apply to use State Land, or give notice of intention to purchase a tenantry freehold.
 
-MIT – see [LICENSE](./LICENSE). Free to reuse, including by other Caribbean governments.
+### [Senior care and elder support](markdown/categories/senior-care.md) (3 services)
+
+National Assistance Board services for older Barbadians: home care, community elder care, and seniors’ recreational activities.
+
+### [Firearms](markdown/categories/firearms.md) (4 services)
+
+Apply for a firearm licence, a dealer or gunsmith licence, a shooting club licence, or to import or export a firearm.
+
+### [Safety and public events](markdown/categories/safety-and-public-events.md) (3 services)
+
+Get a police accident report, a permit for a march or motorcade, or a loud music permit for an event.
+
+### [Business and companies](markdown/categories/business-and-companies.md) (12 services)
+
+Register a company, reserve a name, file company changes with Corporate Affairs, appoint a registered agent and other company services.
+
+### [Trade, exports and imports](markdown/categories/trade-exports-and-imports.md) (7 services)
+
+Apply for a certificate of origin to export goods under a trade agreement, or make a complaint about your treatment at a Caribbean port of entry.
+
+### [Youth and community programmes](markdown/categories/youth-and-community.md) (12 services)
+
+Apply to a Ministry of Youth programme – BYAC, Get Hired, Pathways, Youth Entrepreneurship Scheme, summer camp and arts programmes.

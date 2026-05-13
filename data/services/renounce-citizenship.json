@@ -1,0 +1,48 @@
+{
+  "slug": "renounce-citizenship",
+  "title": "Renounce Barbadian citizenship",
+  "category": "immigration-and-citizenship",
+  "description": "Declare you are giving up Barbadian citizenship.",
+  "summary": [
+    "Some countries do not allow dual citizenship. If you are a Barbadian citizen who is also – or is about to become – a citizen of one of those countries, you may have to renounce Barbadian citizenship.",
+    "The form is the Declaration of Renunciation of Citizenship under Section 7 of the Constitution. The Barbados Citizenship Regulations, 1967 (Regulation 9) set out the process.",
+    "Bring your Barbadian passport, proof of your other citizenship (or that you are about to acquire it), and photo ID. The declaration is signed under oath before an approved officer.",
+    "Renunciation is a serious step. If you change your mind later, you would have to apply to be registered or naturalised again, with no guarantee of success. Talk to an attorney-at-law before you proceed."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, address and date of birth",
+      "your Barbadian citizenship details",
+      "the other country where you hold or are taking up citizenship",
+      "your reason for renouncing"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Barbadian passport"
+      },
+      {
+        "name": "Proof of citizenship in the other country (or evidence that you are about to acquire it)"
+      },
+      {
+        "name": "Photo ID"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "'Some countries do not allow dual citizenship' is a known reality but the specific countries vary over time.",
+    "'Talk to an attorney-at-law before you proceed' is general advice, not on the form."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "tenantry-freehold-purchase-notice",
+  "title": "Give notice of intention to buy your tenantry freehold",
+  "category": "housing-and-land",
+  "description": "Under the Tenantries Freehold Purchase Act, Cap. 239B, give your landlord notice that you intend to buy the freehold of your lot.",
+  "summary": [
+    "Barbados has a long history of tenantries – settlements where individual families rented small lots from a single landowner. The Tenantries Freehold Purchase Act, Cap. 239B gives qualifying tenants a right to purchase the freehold of the lot they live on.",
+    "Form I is the formal notice you give to your landlord that you intend to exercise that right. Section 12(1) of the Act sets out the requirements.",
+    "Bring your photo ID, proof of your tenancy and any survey or sketch of the lot. The form does not need a lawyer, but most people work with one because the purchase that follows is a significant transaction.",
+    "After you give notice, the Act sets out a sequence of valuations and conveyances. If you and your landlord cannot agree, the matter can be referred for arbitration."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "the name of the person who owns the tenantry (your landlord)",
+      "the name of the tenantry the lot is in",
+      "the parish the tenantry is in",
+      "your full name and address",
+      "the date you are giving notice"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Photo ID"
+      },
+      {
+        "name": "Proof of your tenancy"
+      },
+      {
+        "name": "Any survey or sketch of the lot"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Ministry of Housing, Lands and Maintenance",
+    "address": "Block B, 3rd Floor, The Garrison\nSt. Michael",
+    "phone": [
+      "(246) 535-4400"
+    ],
+    "email": "housing@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "'Most people work with a lawyer' is general advice, not on the form.",
+    "‘Sequence of valuations and conveyances’ is general Cap. 239B procedure – the specific steps should be confirmed with the Ministry.",
+    "Fees not stated on the form."
+  ]
+}

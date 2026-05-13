@@ -1,0 +1,51 @@
+{
+  "slug": "student-transfer",
+  "title": "Apply for a student transfer",
+  "category": "immigration-and-citizenship",
+  "description": "Non-immigrant students apply to transfer to a different institution.",
+  "summary": [
+    "If a non-immigrant student wants to change institutions during their studies, they apply for a Student Transfer using Form H.4 under the Immigration Act, Cap. 190.",
+    "The Department of Immigration needs to be satisfied that the new institution is approved, that the student has been accepted, and that the original institution has released them.",
+    "Bring the acceptance letter from the new institution and a letter from the current institution confirming the release. Two passport-size photographs and your valid passport are also needed.",
+    "Plan the timing carefully. The new course should not start before the transfer is approved."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name and passport details",
+      "your current institution and the date you started there",
+      "the new institution you want to transfer to",
+      "the date you want the transfer to take effect",
+      "the reason for the transfer"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Acceptance letter from the new institution"
+      },
+      {
+        "name": "Letter from the current institution confirming release"
+      },
+      {
+        "name": "Two passport-size photographs"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "'New course should not start before the transfer is approved' is general advice."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "nis-self-employed-registration",
+  "title": "Register as self-employed with the NIS",
+  "category": "national-insurance-and-benefits",
+  "description": "Register your self-employment with the National Insurance Office so you can pay contributions.",
+  "summary": [
+    "If you are self-employed in Barbados, you are responsible for paying your own National Insurance contributions. Register first so the NIS knows you are trading and can give you an NIS number for your contributions.",
+    "Once you are registered, you pay contributions on a regular schedule. The amount depends on your declared earnings.",
+    "The form is the digital Self-Employment Registration Form from the NIS Online Social Security Service. You can also use the same form to update your details if your business changes.",
+    "Keep your receipts. You can later request a Contributions Payment Certificate – useful for loans, visas and tax returns."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, date of birth and contact details",
+      "your National Registration Number",
+      "the nature of your self-employed business",
+      "the date you started or plan to start trading",
+      "your expected weekly or monthly earnings"
+    ]
+  },
+  "contact": {
+    "agency": "National Insurance Office",
+    "address": "Culloden Road\nSt. Michael",
+    "phone": [
+      "(246) 467-4000"
+    ],
+    "email": "nationalinsurance@nis.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "related": [
+    {
+      "slug": "self-employed-contributions-certificate",
+      "title": "Get a Contributions Payment Certificate (self-employed)"
+    }
+  ],
+  "assumptions": [
+    "'Pay contributions on a regular schedule' – frequency (monthly, quarterly) and rates should be confirmed with the NIS.",
+    "‘You can also update your details on the same form’ is general practice for online registrations."
+  ]
+}

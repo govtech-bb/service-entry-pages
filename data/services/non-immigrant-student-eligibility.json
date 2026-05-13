@@ -1,0 +1,48 @@
+{
+  "slug": "non-immigrant-student-eligibility",
+  "title": "Get a certificate of eligibility for non-immigrant student status",
+  "category": "immigration-and-citizenship",
+  "description": "Educational institutions issue this so a student can apply for a student visa or status.",
+  "summary": [
+    "Educational institutions in Barbados issue Form H.1 to a student who has been accepted onto a course. The form confirms eligibility so the student can apply for a non-immigrant student status with the Department of Immigration.",
+    "Most students will not see this form themselves – the institution completes it on their behalf and sends it to Immigration. The student then receives confirmation of their non-immigrant student status.",
+    "The institution needs to be approved by the Department of Immigration before it can issue Form H.1. Most established schools, colleges and universities in Barbados are already approved.",
+    "Once the student has their status, they should also complete Form H.2 (the student certificate) at the start of the course."
+  ],
+  "before_you_start": {
+    "intro": "The institution will need:",
+    "items": [
+      "the student's full name, nationality and passport details",
+      "the course of study, start date and expected end date",
+      "the institution's name, address and approval reference",
+      "the financial arrangements supporting the student"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Acceptance letter from the institution"
+      },
+      {
+        "name": "Proof of the student's passport"
+      },
+      {
+        "name": "Proof of financial support"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Most students will not see this form themselves’ is general practice – the institution drives it.",
+    "‘Approved institutions’ – the actual approval process is not documented on the form."
+  ]
+}

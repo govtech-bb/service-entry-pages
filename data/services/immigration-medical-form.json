@@ -1,0 +1,51 @@
+{
+  "slug": "immigration-medical-form",
+  "title": "Complete the Immigration medical form",
+  "category": "immigration-and-citizenship",
+  "description": "A medical form is required for several Immigration applications, including permanent residence and immigrant status.",
+  "summary": [
+    "Several Immigration applications – permanent residence, immigrant status and some others – require a completed Medical Form from an approved doctor.",
+    "Before your appointment, fill in the top of the form with your name, address, passport details and any allergies, conditions or medications.",
+    "Your doctor completes the rest, including a physical exam and any required tests. They sign and stamp the form when they are happy you meet the medical requirements.",
+    "Bring a passport-size photograph – there is a place to attach it on the form. The Department of Immigration will not accept the form without the photo."
+  ],
+  "before_you_start": {
+    "intro": "Before you see your doctor, fill in:",
+    "items": [
+      "your full name, address and date of birth",
+      "your passport details",
+      "any allergies, long-term conditions or medications"
+    ]
+  },
+  "documents": {
+    "intro": "Bring to your medical appointment:",
+    "items": [
+      {
+        "name": "The Medical Form"
+      },
+      {
+        "name": "Photo ID"
+      },
+      {
+        "name": "A passport-size photograph (the form has a place to attach one)"
+      },
+      {
+        "name": "Any recent test results, if you have them"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Approved doctor’ – the form may include a list of approved doctors; the entry page assumes any registered doctor will do.",
+    "‘Required tests’ – the exact tests are not always on the form and may vary by application type.",
+    "Fees (the doctor may charge) are not named."
+  ]
+}

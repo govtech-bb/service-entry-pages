@@ -1,0 +1,64 @@
+{
+  "slug": "permit-to-remove-building-house-boat",
+  "title": "Apply for a permit to move a building, house or boat",
+  "category": "driving-and-transport",
+  "description": "Apply for a Barbados Licensing Authority permit to move a building, house or boat on public roads.",
+  "summary": [
+    "If you want to move a building, a house or a boat across public roads in Barbados, you must get a permit from the Barbados Licensing Authority first.",
+    "The permit lets the Licensing Authority and the police plan for the move – road closures, traffic management, escort vehicles, low-hanging wires – before it happens. Moving any of these without a permit is a serious offence.",
+    "The form is the Application to Remove a Building, House or Boat. You give details about the load, the route, the contractor and the date of the move. The Licensing Authority will look at the route and tell you what conditions apply.",
+    "Apply well in advance. Some moves need utility companies to lift wires temporarily, which has its own lead time."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, address and phone number",
+      "the size, weight and description of what you are moving",
+      "the start and end addresses",
+      "the proposed route and date of the move",
+      "the name of the contractor or transport company doing the move"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Photo ID"
+      },
+      {
+        "name": "Route plan"
+      },
+      {
+        "name": "Proof of insurance for the contractor"
+      },
+      {
+        "name": "Proof of payment of any escort or permit fees"
+      }
+    ]
+  },
+  "how_to_apply": {
+    "options": [
+      {
+        "heading": "In person",
+        "content": [
+          "Hand the completed Application to Remove a Building, House or Boat to the Barbados Licensing Authority."
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Barbados Licensing Authority",
+    "address": "The Pine, East–West Boulevard\nSt. Michael\nBB11000",
+    "phone": [
+      "Pine: (246) 536-0264 or (246) 536-0278",
+      "Holetown: (246) 535-8168 or (246) 535-5169",
+      "Oistins: (246) 535-8147 or (246) 536-8148"
+    ],
+    "email": "BLASupport@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 3:30pm"
+  },
+  "assumptions": [
+    "Document list (route plan, contractor insurance, fee receipt) is inferred from common practice, not stated on the form.",
+    "‘Some moves need utility companies to lift wires temporarily’ is a known operational reality but not stated on the form."
+  ]
+}

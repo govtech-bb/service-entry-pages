@@ -1,0 +1,52 @@
+{
+  "slug": "nhc-rental-application",
+  "title": "Apply for National Housing Corporation rental housing",
+  "category": "housing-and-land",
+  "description": "Apply to rent a home from the National Housing Corporation.",
+  "summary": [
+    "The National Housing Corporation owns and manages rental homes across Barbados. Use this form to apply to rent one.",
+    "The NHC keeps a waiting list. As homes become available, the NHC matches them to applicants based on family size, income and how long you have been waiting.",
+    "You will need to give details of every person who will live with you – their names, ages and relationship to you. You also need to give your household income so the NHC can work out which rents you can afford.",
+    "Bring photo ID for every adult in the household, recent payslips or proof of income, birth certificates for any children, and your marriage certificate if applicable."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, current address and date of birth",
+      "your National Registration Number",
+      "your household income",
+      "the people who will live with you, with their names and ages",
+      "the type of home you need (size, location, accessibility)"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Photo ID for every adult in the household"
+      },
+      {
+        "name": "Recent payslips or proof of income"
+      },
+      {
+        "name": "Birth certificates for any children"
+      },
+      {
+        "name": "Marriage certificate, if applicable"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "National Housing Corporation",
+    "address": "Country Road\nSt. Michael",
+    "phone": [
+      "(246) 426-4892"
+    ],
+    "email": "info@nhc.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "assumptions": [
+    "‘NHC matches applicants based on family size, income and how long you have been waiting’ is general practice.",
+    "Fees and waiting-list lengths not stated."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "certificate-of-citizenship-by-descent",
+  "title": "Get a certificate of citizenship by descent",
+  "category": "immigration-and-citizenship",
+  "description": "Apply for a certificate confirming Barbadian citizenship by descent under the Constitution.",
+  "summary": [
+    "If you were born outside Barbados and a parent or grandparent is a Barbadian citizen, you may have a claim to Barbadian citizenship by descent under the Constitution. A Certificate of Citizenship by Descent is the formal proof.",
+    "The relevant sections of the Constitution are 2(2), 5(1) and 5(2). The form lets you apply under any of them. The Department of Immigration will check which applies to you.",
+    "Bring your birth certificate, plus the birth certificate of the Barbadian parent or grandparent. Marriage certificates that link the line of descent are also needed.",
+    "Once issued, the certificate is your proof of Barbadian citizenship. You can use it to apply for a Barbadian passport."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name (in capital letters), maiden name if married",
+      "your date and place of birth",
+      "your current nationality and passport details",
+      "the full name, date of birth and citizenship details of the Barbadian parent or grandparent"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Your birth certificate"
+      },
+      {
+        "name": "The Barbadian parent's or grandparent's birth certificate"
+      },
+      {
+        "name": "Marriage certificates linking the line of descent"
+      },
+      {
+        "name": "Two passport-size photographs"
+      },
+      {
+        "name": "Valid passport"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "Document list (birth certificates plus marriage certificates linking the line of descent) is general practice for citizenship-by-descent claims."
+  ]
+}

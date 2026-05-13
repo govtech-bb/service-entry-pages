@@ -1,0 +1,60 @@
+{
+  "slug": "apply-for-permanent-residence",
+  "title": "Apply for permanent residence",
+  "category": "immigration-and-citizenship",
+  "description": "Apply to live in Barbados permanently under the Immigration Act, Cap. 190.",
+  "summary": [
+    "Permanent residence lets a non-national live in Barbados without time limits. You can work, own property and access most services on similar terms to a citizen, but you do not have a Barbadian passport.",
+    "The form is Form A.1 under the Immigration Act, Cap. 190. The Chief Immigration Officer reviews every application. Permanent residence is granted at their discretion, and a decision can take several months.",
+    "You will need a police record certificate from every country you have lived in for the last five years, a completed Immigration Medical Form, and proof of income or financial support. The bar is high.",
+    "If you have lived in Barbados continuously for several years on immigrant status, you may have a stronger case. If you have not, talk to an attorney-at-law before you apply – they can help you put the strongest application together."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name and any other names you have used",
+      "your date and country of birth, and nationality",
+      "your passport number and expiry date",
+      "your address in Barbados and overseas",
+      "your occupation and your income",
+      "details of family members who will live with you"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Four passport-size photographs"
+      },
+      {
+        "name": "Police record certificate from every country you have lived in for the last 5 years"
+      },
+      {
+        "name": "Medical Form (see 'Complete the Immigration Medical Form')"
+      },
+      {
+        "name": "Marriage certificate, if applicable"
+      },
+      {
+        "name": "Proof of income or financial support"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Police record from every country you have lived in for the last five years’ is general Immigration practice; the form may use different wording.",
+    "Fees are not named – the current schedule should be confirmed with the Department of Immigration.",
+    "Contact details (Careenage House address, phone, email) are working details that should be confirmed."
+  ]
+}

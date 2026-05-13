@@ -1,0 +1,57 @@
+{
+  "slug": "register-child-under-18-as-citizen",
+  "title": "Register a child under 18 as a citizen of Barbados",
+  "category": "immigration-and-citizenship",
+  "description": "Parents or guardians apply to register a child under 18 as a citizen of Barbados.",
+  "summary": [
+    "A child under 18 who has a claim to Barbadian citizenship (usually through a Barbadian parent) can be registered as a citizen. The form is Form R.4 under the Barbados Citizenship Regulations 1967.",
+    "A parent, guardian, or other person with parental responsibility makes the application. The child's birth certificate, the parent's birth certificate or proof of Barbadian citizenship, and the marriage certificate of the parents (if applicable) are all needed.",
+    "The application must be completed, subscribed and submitted in duplicate. Bring two passport-size photographs of the child.",
+    "Once approved, the child is a citizen of Barbados and is eligible for a Barbadian passport."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "the child's full name, date and place of birth",
+      "the parent(s)' full name and Barbadian citizenship details",
+      "the basis on which the child can be registered",
+      "the child's current nationality and passport, if any",
+      "your relationship to the child"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you (two copies of each):",
+    "items": [
+      {
+        "name": "The child's birth certificate"
+      },
+      {
+        "name": "The parent's birth certificate or proof of Barbadian citizenship"
+      },
+      {
+        "name": "Marriage certificate of the parents, if applicable"
+      },
+      {
+        "name": "Two passport-size photographs of the child"
+      },
+      {
+        "name": "The child's current passport, if any"
+      },
+      {
+        "name": "Photo ID for the parent or guardian"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Eligible for a Barbadian passport’ is the natural next step but is not part of this form."
+  ]
+}

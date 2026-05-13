@@ -1,0 +1,59 @@
+{
+  "slug": "apply-for-immigrant-status",
+  "title": "Apply for immigrant status",
+  "category": "immigration-and-citizenship",
+  "description": "Apply for the right to live and work in Barbados as an immigrant (non-national registration).",
+  "summary": [
+    "Immigrant status is the long-term right to live in Barbados. It is different from permanent residence – immigrant status often comes first, and people apply for permanent residence after living here for some years on immigrant status.",
+    "The application is Form A under the Immigration Act, Cap. 190. The form must be completed in DUPLICATE – two copies – either by typewriter or in legible block letters. Every question must be answered. Use a separate sheet if there is not enough room.",
+    "You need a valid passport, four passport-size photographs, a police record certificate, a completed Medical Form, and proof of income or financial support. If you are married, bring the marriage certificate.",
+    "The Chief Immigration Officer reviews every application. Decisions can take several months. If your application is approved, you will be issued with an immigrant status card or letter."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, surname and middle names",
+      "your date and country of birth, and your nationality",
+      "your passport details",
+      "your address in Barbados and overseas",
+      "your occupation and your income",
+      "details of family members in Barbados"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you (two copies of each):",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Four passport-size photographs"
+      },
+      {
+        "name": "Police record certificate"
+      },
+      {
+        "name": "Medical Form"
+      },
+      {
+        "name": "Marriage certificate, if applicable"
+      },
+      {
+        "name": "Proof of income or financial support"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Immigrant status often comes before permanent residence’ is the typical pathway in Barbados but the legal framing should be confirmed.",
+    "Document list is from the form's instructions plus general practice (police record)."
+  ]
+}

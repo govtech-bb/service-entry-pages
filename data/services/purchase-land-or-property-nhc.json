@@ -1,0 +1,54 @@
+{
+  "slug": "purchase-land-or-property-nhc",
+  "title": "Apply to buy land or property from the National Housing Corporation",
+  "category": "housing-and-land",
+  "description": "Apply to buy a house, plot or property from the National Housing Corporation.",
+  "summary": [
+    "The National Housing Corporation sells land and properties to Barbadians who meet its eligibility criteria. Most of the properties sold are starter homes for first-time buyers or affordable housing units.",
+    "Use the Application Form for the Purchase of Land or Property. The NHC asks for your personal details, your household income, your savings towards a deposit, and the type of property you want.",
+    "Once your application is in, the NHC will assess your eligibility and add you to the relevant list. As suitable properties become available, the NHC matches them to applicants.",
+    "Bring your photo ID, recent payslips or income tax assessment, proof of any deposit you have saved, and your marriage certificate if applicable."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, address, date of birth and marital status",
+      "your National Registration Number",
+      "your phone number and email",
+      "your household income and any spouse's income",
+      "the property or area you are interested in",
+      "details of any existing property you own"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Photo ID"
+      },
+      {
+        "name": "Recent payslips or income tax assessment"
+      },
+      {
+        "name": "Proof of any deposit you have saved"
+      },
+      {
+        "name": "Marriage certificate, if applicable"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "National Housing Corporation",
+    "address": "Country Road\nSt. Michael",
+    "phone": [
+      "(246) 426-4892"
+    ],
+    "email": "info@nhc.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "assumptions": [
+    "'Most of the properties sold are starter homes for first-time buyers or affordable housing units' is general NHC practice.",
+    "‘NHC will assess your eligibility and add you to a list’ is the typical process.",
+    "Contact details (Country Road address, phone, email) are working details that should be confirmed."
+  ]
+}

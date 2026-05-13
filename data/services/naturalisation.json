@@ -1,0 +1,68 @@
+{
+  "slug": "naturalisation",
+  "title": "Apply for citizenship by naturalisation",
+  "category": "immigration-and-citizenship",
+  "description": "Aliens or British Protected Persons apply to become citizens of Barbados by naturalisation.",
+  "summary": [
+    "If you are not a Commonwealth citizen, the way to become a citizen of Barbados is naturalisation. The form is Form N.1 under the Barbados Citizenship Regulations, 1967.",
+    "You must have lived in Barbados for a qualifying period and shown good character throughout. The form asks for every address you have lived at for the last 10 years, plus details of your spouse and children.",
+    "Two referees are needed. They must have known you for at least 5 years and be of good standing themselves – usually a Justice of the Peace, an attorney-at-law, a Permanent Secretary or a Minister of Religion.",
+    "You will also need to make a citizenship affidavit. See the related service for how to do that."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, address and date of birth",
+      "your current nationality and passport details",
+      "every address you have lived at for the last 10 years",
+      "details of your spouse and children, if any",
+      "the names and addresses of two referees who have known you for at least 5 years"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Birth certificate"
+      },
+      {
+        "name": "Police record certificate"
+      },
+      {
+        "name": "Marriage certificate, if applicable"
+      },
+      {
+        "name": "Two passport-size photographs"
+      },
+      {
+        "name": "Proof of residence in Barbados"
+      },
+      {
+        "name": "Citizenship affidavit (see 'Make a citizenship affidavit')"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "related": [
+    {
+      "slug": "citizenship-affidavit",
+      "title": "Make a citizenship affidavit"
+    }
+  ],
+  "assumptions": [
+    "'Qualifying residence period' – the exact length should be confirmed with the Department of Immigration.",
+    "‘Known you for at least 5 years’ is the typical referee requirement.",
+    "‘Justice of the Peace, attorney-at-law, Permanent Secretary, Minister of Religion’ are the typical approved referee categories."
+  ]
+}

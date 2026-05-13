@@ -1,0 +1,59 @@
+{
+  "slug": "citizenship-affidavit",
+  "title": "Make a citizenship affidavit",
+  "category": "immigration-and-citizenship",
+  "description": "A sworn affidavit in support of a citizenship application.",
+  "summary": [
+    "A citizenship affidavit is a sworn statement that supports a citizenship application. You make the affidavit before a Notary Public, an attorney-at-law or a Commissioner for Oaths.",
+    "The affidavit usually confirms three things: who you are, where you have lived, and that you are of good character. The exact wording depends on the application you are supporting.",
+    "Bring your photo ID, proof of your residence in Barbados, and the citizenship application that this affidavit supports. The attorney or notary will help you draft the wording if you do not have a template.",
+    "There is no government fee for the affidavit itself, but the attorney or notary will normally charge their professional fee."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name and address",
+      "the parish in Barbados where you live",
+      "the citizenship application you are supporting",
+      "the facts you are swearing to (identity, residence, character)"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Photo ID"
+      },
+      {
+        "name": "Proof of residence in Barbados"
+      },
+      {
+        "name": "The completed citizenship application this affidavit supports"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "related": [
+    {
+      "slug": "naturalisation",
+      "title": "Apply for citizenship by naturalisation"
+    },
+    {
+      "slug": "register-as-citizen-commonwealth",
+      "title": "Register as a citizen of Barbados (Commonwealth citizen)"
+    }
+  ],
+  "assumptions": [
+    "‘Made before a Notary Public, attorney-at-law or Commissioner for Oaths’ is general practice for affidavits in Barbados.",
+    "‘No government fee’ is inferred.",
+    "‘Confirms identity, residence and good character’ is the typical content – actual content depends on the application."
+  ]
+}

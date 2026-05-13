@@ -1,0 +1,58 @@
+{
+  "slug": "extend-your-stay",
+  "title": "Apply to extend your stay in Barbados",
+  "category": "immigration-and-citizenship",
+  "description": "Apply for an extension of stay before your current permission to be in Barbados runs out.",
+  "summary": [
+    "When you arrive in Barbados as a visitor, you are normally given a stamp for a specific period – often 28 or 90 days. If you need to stay longer, you must apply to the Department of Immigration before your current stay expires.",
+    "Form B is the application. The Department asks for your name, passport details, arrival date, current expiry date, your address in Barbados, the reason for the extension and the new date you want to stay until.",
+    "Apply at least a week before your current stay expires. If you let your stay run out, you can be fined and may have problems on future trips.",
+    "Common reasons for extension include medical treatment, a longer holiday, or staying with family. The Department of Immigration looks at every application on its merits."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name and passport details",
+      "the date you arrived in Barbados",
+      "the date your current stay expires",
+      "your address in Barbados",
+      "the reason you need more time",
+      "the new date you want to stay until"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Two passport-size photographs"
+      },
+      {
+        "name": "Onward or return ticket, if you have one"
+      },
+      {
+        "name": "Letter from your employer, host or school, if relevant"
+      },
+      {
+        "name": "Proof of payment of the extension fee"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "'Often 28 or 90 days' is the typical visitor permission – exact length depends on nationality.",
+    "‘At least a week before your stay expires’ is general advice, not stated on the form.",
+    "Fee structure is not named – confirm with the Department of Immigration.",
+    "Document list (return ticket, employer letter, fee receipt) is based on common practice."
+  ]
+}

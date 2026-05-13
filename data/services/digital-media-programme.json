@@ -1,0 +1,35 @@
+{
+  "slug": "digital-media-programme",
+  "title": "Apply for the Digital Media Training Programme",
+  "category": "youth-and-community",
+  "description": "Apply to the Ministry of Youth Digital Media Training Programme.",
+  "summary": [
+    "The Digital Media Training Programme is a Ministry of Youth, Sports and Community Empowerment programme run by the Division of Youth Affairs. It trains young Barbadians in content creation, social media, video, photography and digital design.",
+    "Participants get classroom training, hands-on practice with kit, and a chance to work on real projects. Many graduates go on to freelance work, jobs in marketing, or starting their own creative businesses.",
+    "Applications happen at set times each year. The application form asks for the usual details – name, address, contact, NRN, plus your area of interest and your country of birth and nationality.",
+    "The Division of Youth Affairs will keep your details after the programme so they can contact you to ask how you are getting on – with your consent. You can withdraw consent at any time."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, address, sex and age",
+      "your phone number, email and date of birth",
+      "your National Registration Number",
+      "your country of birth and nationality",
+      "the area of digital media you want to focus on"
+    ]
+  },
+  "contact": {
+    "agency": "Ministry of Youth, Sports and Community Empowerment",
+    "address": "Sky Mall, Haggatt Hall\nSt. Michael",
+    "phone": [
+      "(246) 535-3700"
+    ],
+    "email": "youth@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "assumptions": [
+    "'Run by the Division of Youth Affairs, Prime Minister's Office' is from the form. Other ministry details are inferred.",
+    "Eligibility – the form does not state a specific age range. Most Ministry of Youth programmes target 14-30."
+  ]
+}

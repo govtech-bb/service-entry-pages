@@ -1,0 +1,58 @@
+{
+  "slug": "citizen-by-marriage",
+  "title": "Apply for citizenship by marriage to a Barbadian",
+  "category": "immigration-and-citizenship",
+  "description": "Spouses of Barbadian citizens apply for registration as a citizen.",
+  "summary": [
+    "Spouses of Barbadian citizens can apply to be registered as a citizen themselves under Sections 3(1), 3(3), 3A(1)(b) or 6 of the Constitution. The form is Form R.1.",
+    "You must have been married to your Barbadian spouse for a qualifying period before you can apply. The form asks for the date and place of the marriage, plus every address you have lived at since the wedding.",
+    "Caution – Section 15(1) of the Barbados Citizenship Act says it is an offence to make a false statement on the form, or to omit a material fact. The application should be filled in carefully and honestly.",
+    "Bring your marriage certificate, your spouse's birth certificate or other proof of Barbadian citizenship, your own birth certificate, a police record certificate and two passport-size photographs."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, maiden name (if applicable), address and date of birth",
+      "your current nationality and passport details",
+      "your spouse's full name, date of birth and Barbadian citizenship details",
+      "the date and place of your marriage",
+      "every address you have lived at since the marriage"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you (two copies of each):",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Marriage certificate"
+      },
+      {
+        "name": "Your spouse's birth certificate or proof of Barbadian citizenship"
+      },
+      {
+        "name": "Your own birth certificate"
+      },
+      {
+        "name": "Police record certificate"
+      },
+      {
+        "name": "Two passport-size photographs"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "'Qualifying period of marriage' – the exact period should be confirmed with the Department of Immigration.",
+    "The Section 15(1) caution is from the form."
+  ]
+}

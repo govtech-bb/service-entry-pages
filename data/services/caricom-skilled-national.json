@@ -1,0 +1,65 @@
+{
+  "slug": "caricom-skilled-national",
+  "title": "Apply for indefinite stay as a CARICOM Skilled National",
+  "category": "immigration-and-citizenship",
+  "description": "Qualifying CARICOM nationals apply for indefinite stay under the Movement of Skilled Nationals Act.",
+  "summary": [
+    "The Caribbean Community (Movement of Skilled Nationals) Act, Cap. 186A is part of how CARICOM gives qualifying nationals the right to live and work across member states. If you are a CARICOM citizen and you have one of the recognised qualifications, you can apply for indefinite stay in Barbados.",
+    "Qualifying categories include university degree holders, media workers, artists, musicians, sportspeople, approved skilled-trade qualifications and Associate Degree holders. Other categories have been added over time, so check the latest list before you apply.",
+    "You will need a CARICOM Skills Certificate – this is issued by the country where you got your qualification. Bring it with you, plus the original certificates, a police record certificate and two photographs.",
+    "Indefinite stay is exactly what it says – there is no expiry. You can work for any employer, change jobs and apply for permanent residence later if you want to."
+  ],
+  "who_can_apply": {
+    "intro": "You can apply if you are a CARICOM national and you have one of:",
+    "items": [
+      "a university degree",
+      "a recognised qualification as a media worker, sportsperson, artist or musician",
+      "an approved skilled-trade qualification",
+      "an Associate Degree or equivalent",
+      "any other category added to the Act"
+    ]
+  },
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name, address and contact details",
+      "your passport details and nationality",
+      "your qualifications and experience",
+      "your CARICOM Skills Certificate (if you have one)"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Valid CARICOM passport"
+      },
+      {
+        "name": "CARICOM Skills Certificate"
+      },
+      {
+        "name": "Original certificates of your qualifications"
+      },
+      {
+        "name": "Police record certificate"
+      },
+      {
+        "name": "Two passport-size photographs"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "Categories of qualifying CARICOM skilled national are based on the long-standing list. New categories may have been added.",
+    "‘Indefinite stay is exactly what it says’ – the legal status varies in detail across CARICOM countries.",
+    "‘CARICOM Skills Certificate is issued by the country where you got your qualification’ is general practice."
+  ]
+}

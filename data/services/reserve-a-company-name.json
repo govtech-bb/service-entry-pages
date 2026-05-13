@@ -1,0 +1,48 @@
+{
+  "slug": "reserve-a-company-name",
+  "title": "Reserve a company name",
+  "category": "business-and-companies",
+  "description": "Reserve a name for a new Barbadian company before you incorporate it.",
+  "summary": [
+    "Before you can register a company in Barbados, you need to make sure the name you want is not already taken. Reserving the name puts a hold on it while you prepare the rest of the incorporation paperwork.",
+    "The form is Form 33 under the Companies Act. List your preferred name and one or two alternatives in case it is already in use.",
+    "Most people work with an attorney-at-law or a corporate services provider to reserve and incorporate at the same time. You can also reserve a name yourself by filing the form directly with CAIPO.",
+    "Once reserved, the name is held for a limited period. If you do not complete incorporation in that window, you will have to reserve it again."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "the proposed name (plus one or two alternatives in case it is taken)",
+      "the type of company (limited, unlimited, society with restricted liability)",
+      "your full name, address and contact details"
+    ]
+  },
+  "contact": {
+    "agency": "Corporate Affairs and Intellectual Property Office (CAIPO)",
+    "address": "Baobab Tower, Ground Floor\nWarrens\nSt. Michael",
+    "phone": [
+      "(246) 535-2401"
+    ],
+    "email": "caipo@caipo.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "related": [
+    {
+      "slug": "register-a-domestic-company",
+      "title": "Register a domestic company"
+    },
+    {
+      "slug": "reserve-a-business-name",
+      "title": "Reserve a business name (sole trader)"
+    },
+    {
+      "slug": "name-search-and-reservation",
+      "title": "Request a company name search"
+    }
+  ],
+  "assumptions": [
+    "'The name is held for a limited period' – the exact length (often 90 days in similar jurisdictions) should be confirmed with CAIPO.",
+    "‘Form 33 under the Companies Act’ – we have inferred the section reference from the form header.",
+    "Fees not stated – the form does not include a fee, so we have left it out."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "community-elder-care-programme",
+  "title": "Apply for the Community Elder Care Companion Programme",
+  "category": "senior-care",
+  "description": "Apply for a community elder care companion through the National Assistance Board.",
+  "summary": [
+    "The Community Elder Care Companion Programme is similar to the Home Care Programme but lighter-touch. A trained companion visits the senior at regular intervals for social interaction, conversation, light practical help and to keep an eye on their general wellbeing.",
+    "It is for older Barbadians who are still largely independent but benefit from regular contact – particularly people who live alone or whose family is overseas.",
+    "An NAB officer will speak to the senior to understand their interests, daily routine and any mobility needs. The NAB then matches a companion with similar interests.",
+    "Bring a recent medical report and photo ID. The NAB will set up the first visit and check in regularly to make sure the match is working."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "the senior's full name, address and date of birth",
+      "the senior's National Registration Number",
+      "the senior's interests, daily routine and any mobility needs",
+      "the family or emergency contact",
+      "any existing care arrangements"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Photo ID for the senior"
+      },
+      {
+        "name": "Photo ID for the applicant"
+      },
+      {
+        "name": "Recent medical report"
+      },
+      {
+        "name": "Proof of relationship, if you are applying on someone's behalf"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "National Assistance Board, Ministry of People Empowerment and Elder Affairs",
+    "address": "Wildey, St. Michael",
+    "phone": [
+      "(246) 535-1900"
+    ],
+    "email": "nab@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "assumptions": [
+    "'Lighter-touch' description is inferred from the contrast with the Home Care Programme.",
+    "‘Particularly people who live alone or whose family is overseas’ is a known target group but not on the form's section list."
+  ]
+}

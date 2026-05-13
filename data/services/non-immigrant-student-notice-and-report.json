@@ -1,0 +1,35 @@
+{
+  "slug": "non-immigrant-student-notice-and-report",
+  "title": "Submit a notice and report on a non-immigrant student",
+  "category": "immigration-and-citizenship",
+  "description": "Institutions notify Immigration when a non-immigrant student's status changes.",
+  "summary": [
+    "Form H.3 is for institutions, not students. If a non-immigrant student leaves the course, transfers, completes early, or has any other change in status, the institution must notify the Department of Immigration.",
+    "The notice protects the student – the Department needs to know whether the student is still entitled to the non-immigrant status they were granted.",
+    "Most institutions have a designated reporting officer (often the registrar or international student officer) who handles all H.3 filings.",
+    "The form should be sent in promptly. Late or missing reports can lead to enforcement action against the institution."
+  ],
+  "before_you_start": {
+    "intro": "The institution will need:",
+    "items": [
+      "the student's full name and passport details",
+      "the change being reported (left course, transfer, completed, etc.)",
+      "the date the change took effect",
+      "any new institution or course information",
+      "the reporting officer's name and contact"
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Late or missing reports can lead to enforcement action’ is general Immigration practice.",
+    "‘Designated reporting officer’ is common practice in institutions."
+  ]
+}

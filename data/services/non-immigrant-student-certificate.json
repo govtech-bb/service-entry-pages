@@ -1,0 +1,50 @@
+{
+  "slug": "non-immigrant-student-certificate",
+  "title": "Apply for a non-immigrant student certificate",
+  "category": "immigration-and-citizenship",
+  "description": "Students complete this form after starting their studies in Barbados.",
+  "summary": [
+    "Once a non-immigrant student has started their course, they complete Form H.2 – the Certificate by Non-Immigrant Student. It is part of the regular reporting required for non-immigrant student status.",
+    "The form asks for your passport details, the name and address of the institution, your course and your address in Barbados.",
+    "You will normally complete a new form for each academic year, and again if any of the key details (course, institution, address) change.",
+    "Keep a copy. You may be asked for it at re-entry or when you renew your non-immigrant status."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name and passport details",
+      "your nationality and date of birth",
+      "the name and address of your institution",
+      "your course of study and current year",
+      "your address in Barbados"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you:",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Letter from your institution confirming current enrolment"
+      },
+      {
+        "name": "Two passport-size photographs"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Complete a new form for each academic year’ is general practice for student certificates.",
+    "‘Keep a copy’ is general advice.",
+    "Fees not named."
+  ]
+}

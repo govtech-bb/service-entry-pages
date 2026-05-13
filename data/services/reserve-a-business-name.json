@@ -1,0 +1,33 @@
+{
+  "slug": "reserve-a-business-name",
+  "title": "Reserve a business name (sole trader)",
+  "category": "business-and-companies",
+  "description": "Reserve a trading name for a sole trader.",
+  "summary": [
+    "If you are trading as a sole trader – not as a company – you register your trading name under the Registration of Business Names Act. Before you register, you reserve the name.",
+    "The Business Name Reservation form is a single-page form completed by the individual who will trade under the name. You list the proposed name and the nature of the business.",
+    "Reserving a business name is different from reserving a company name. A business name is held by an individual person; a company name belongs to a separate legal entity.",
+    "Once your name is reserved, file the business name registration to formally register the name and start trading."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "the proposed business name",
+      "the nature of the business",
+      "your full name, address and National Registration Number"
+    ]
+  },
+  "contact": {
+    "agency": "Corporate Affairs and Intellectual Property Office (CAIPO)",
+    "address": "Baobab Tower, Ground Floor\nWarrens\nSt. Michael",
+    "phone": [
+      "(246) 535-2401"
+    ],
+    "email": "caipo@caipo.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "assumptions": [
+    "'Sole trader' is the most common use of this form, but partnerships of two or more individuals can also reserve a business name.",
+    "‘Different from reserving a company name’ is a real distinction in Barbadian law but not explicit on the form."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "register-as-citizen-commonwealth",
+  "title": "Register as a citizen of Barbados (Commonwealth citizen)",
+  "category": "immigration-and-citizenship",
+  "description": "Commonwealth citizens apply to be registered as a citizen of Barbados.",
+  "summary": [
+    "Citizens of Commonwealth countries can apply to be registered as a citizen of Barbados once they meet the residence and good-character requirements. ‘Registration’ here is the legal route under the Constitution that applies specifically to Commonwealth citizens – it is different from naturalisation.",
+    "The application must be completed, subscribed (signed under oath) and submitted in duplicate. Names and addresses must be in block capitals.",
+    "Two referees are needed. They must have known you for a substantial period and be willing to confirm your good character. The Department of Immigration may contact them.",
+    "Bring your valid passport, your birth certificate, marriage certificate (if applicable), a police record certificate, two passport-size photographs and proof of residence in Barbados."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "your full name and address (in block capitals)",
+      "your date and place of birth",
+      "your current nationality and any other citizenship you hold",
+      "every address you have lived at in Barbados, with dates",
+      "the names and addresses of two referees"
+    ]
+  },
+  "documents": {
+    "intro": "Bring with you (two copies of each):",
+    "items": [
+      {
+        "name": "Valid passport"
+      },
+      {
+        "name": "Birth certificate"
+      },
+      {
+        "name": "Marriage certificate, if applicable"
+      },
+      {
+        "name": "Police record certificate"
+      },
+      {
+        "name": "Two passport-size photographs"
+      },
+      {
+        "name": "Proof of residence in Barbados"
+      }
+    ]
+  },
+  "contact": {
+    "agency": "Department of Immigration, Ministry of Home Affairs",
+    "address": "Careenage House, The Wharf\nBridgetown, St. Michael",
+    "phone": [
+      "(246) 535-4100"
+    ],
+    "email": "immigration@barbados.gov.bb",
+    "hours": "Open Monday to Friday: 8:15am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Substantial period’ for referees – the form may state a specific minimum (commonly 5 years)."
+  ]
+}

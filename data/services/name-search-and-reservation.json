@@ -1,0 +1,34 @@
+{
+  "slug": "name-search-and-reservation",
+  "title": "Request a company name search and reservation",
+  "category": "business-and-companies",
+  "description": "Ask CAIPO to check whether your chosen name is available and reserve it.",
+  "summary": [
+    "If you are not sure whether a name is already in use, you can ask CAIPO to do a name search before reserving it.",
+    "The form is Form 15. It covers names for companies and societies with restricted liability.",
+    "List every name you want CAIPO to check. The results tell you which are clear and which are already taken. You can then reserve a clear name straight away.",
+    "Most people do a name search and a reservation together. If you are confident your preferred name is available, you can skip the search and reserve it directly."
+  ],
+  "before_you_start": {
+    "intro": "You will need to know:",
+    "items": [
+      "the names you want CAIPO to search (you can list more than one)",
+      "the type of entity you plan to register",
+      "your contact details"
+    ]
+  },
+  "contact": {
+    "agency": "Corporate Affairs and Intellectual Property Office (CAIPO)",
+    "address": "Baobab Tower, Ground Floor\nWarrens\nSt. Michael",
+    "phone": [
+      "(246) 535-2401"
+    ],
+    "email": "caipo@caipo.gov.bb",
+    "hours": "Open Monday to Friday: 8:30am to 4:30pm"
+  },
+  "assumptions": [
+    "‘Form 15’ is inferred from the form header.",
+    "‘Skip the search and reserve directly’ is general practice, not stated on the form.",
+    "Fees not stated."
+  ]
+}
